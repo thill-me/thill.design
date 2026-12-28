@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://thill.design/</loc></url>
-  <url><loc>https://thill.design/en/</loc></url>
+  <url><loc>https://thill.design/ar/</loc></url>
   <url><loc>https://thill.design/star-by-star/</loc></url>
-  <url><loc>https://thill.design/en/star-by-star/</loc></url>
+  <url><loc>https://thill.design/ar/star-by-star/</loc></url>
+  <url><loc>https://thill.design/about/</loc></url>
+  <url><loc>https://thill.design/ar/about/</loc></url>
 </urlset>

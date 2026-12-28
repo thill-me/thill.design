@@ -1,0 +1,7 @@
+/* thill.design · light grey by day (loaded after site.css). Dawn, dusk and night keep the original lighting from site.css. */
+:root{
+  --bg:#ECECEB;--paper:#F7F7F6;--ink:#1D1D1F;--mute:#6E6E73;--line:rgba(29,29,31,.1);
+  --gold:#A8874F;--shc:rgba(40,42,48,.16);--logo:#1D1D1F;--logosh:rgba(29,29,31,.16)}
+.badge-gold{background:rgba(226,196,143,.4)}
+.prod,.card,.file,.pcard,.how .step{background:var(--paper)}
+.pdf{background:var(--ink);color:var(--paper)}

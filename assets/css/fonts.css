@@ -1,0 +1,72 @@
+/* thill.design · type: editorial titles (Cormorant Garamond / Amiri), IBM Plex for reading. Loaded last. */
+:root{--f:'IBM Plex Sans','IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --fh:'Cormorant Garamond','Amiri',Georgia,serif}
+[dir=rtl]{--f:'IBM Plex Sans Arabic','IBM Plex Sans',system-ui,sans-serif;--fh:'Amiri','Cormorant Garamond',serif}
+body{font-family:var(--f);font-weight:300;line-height:1.7}
+[dir=rtl] body{line-height:1.85}
+h1,h2,h3,.statement p,.counter b,.price,.pcard h3,.prod h3,.card h3,.p-txt h1,.hero h1,.s-txt h1,.follow h2,.nf h1{font-family:var(--fh)}
+/* English: Cormorant is small on the line, so titles get a little more size and weight */
+[dir=ltr] h1,[dir=ltr] h2,[dir=ltr] h3{font-weight:500;letter-spacing:-.01em;line-height:1.08}
+[dir=ltr] h2{font-size:clamp(1.9rem,3.9vw,2.9rem)}
+[dir=ltr] .p-txt h1{font-size:clamp(2.8rem,6.2vw,4.6rem);font-weight:500}
+[dir=ltr] .card h3,[dir=ltr] .pcard h3,[dir=ltr] .prod h3{font-size:1.65rem}
+[dir=ltr] .how h3{font-size:1.35rem}
+/* Arabic: Amiri at regular weight, generous line height */
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{font-weight:400;line-height:1.55;letter-spacing:0}
+[dir=rtl] h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+[dir=rtl] .p-txt h1{font-size:clamp(2.6rem,5.6vw,4.2rem);font-weight:400}
+[dir=rtl] .card h3,[dir=rtl] .pcard h3,[dir=rtl] .prod h3{font-size:1.55rem}
+.price{font-family:var(--f);font-weight:400}
+.counter b{font-weight:500}
+.kicker{font-family:var(--f);font-weight:400}
+.btn{font-family:var(--f);font-weight:500;letter-spacing:.01em}
+.faq summary{font-weight:400}
+.chain .s text{font-family:'IBM Plex Sans',sans-serif}
+
+/* language switch: a small pill where the light slides from one language to the other, with its shadow */
+.top-home{justify-content:space-between}
+.langsw{position:relative;display:inline-flex;align-items:stretch;direction:ltr;width:58px;height:26px;padding:2px;border-radius:99px;
+  background:color-mix(in srgb,var(--ink) 6%,transparent);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;flex:none}
+.langsw .knob{position:absolute;top:2px;left:2px;width:27px;height:22px;border-radius:99px;background:var(--paper);
+  box-shadow:calc(var(--sx)*.25px) calc(var(--sy)*.25px) calc(var(--sb)*.35px) var(--shc),0 0 0 1px var(--line);
+  transition:transform .45s cubic-bezier(.3,1.4,.5,1),box-shadow .6s}
+.langsw[data-cur=ar] .knob{transform:translateX(27px)}
+.langsw .lo{position:relative;z-index:1;flex:1;display:grid;place-items:center;height:100%;line-height:1;color:var(--mute);transition:color .3s;
+  font-family:'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif;font-weight:500;font-size:.68rem;letter-spacing:.02em}
+.langsw .lo-ar{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:.8rem;transform:translateY(-1px)}
+.langsw[data-cur=en] .lo-en,.langsw[data-cur=ar] .lo-ar{color:var(--ink)}
+.langsw:hover[data-cur=en] .knob{transform:translateX(3px)}
+.langsw:hover[data-cur=ar] .knob{transform:translateX(24px)}
+.langsw.go[data-cur=en] .knob{transform:translateX(27px)}
+.langsw.go[data-cur=ar] .knob{transform:translateX(0)}
+.langsw.go .lo{color:var(--mute)}
+.langsw.go[data-cur=en] .lo-ar,.langsw.go[data-cur=ar] .lo-en{color:var(--ink)}
+.nav .langsw:hover{color:inherit}
+
+.top .nav a.langsw.langsw{display:inline-flex}
+
+.sun output{min-width:0;white-space:nowrap}
+
+/* local time slider lives in the header, at the start side (left in English, right in Arabic) */
+.top-start{display:flex;align-items:center;gap:1rem;min-width:0}
+.top .sun{position:static;inset:auto;bottom:auto;z-index:auto;display:flex;align-items:center;gap:.55rem;
+  background:transparent;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0;font-size:.78rem;color:var(--mute)}
+.top .sun-ico{width:12px;height:12px}
+.top .sun input{width:clamp(80px,11vw,140px);height:18px;margin:0}
+.top .sun output{min-width:0;white-space:nowrap;color:var(--ink)}
+.has-sticky .top .sun{bottom:auto}
+@media(max-width:600px){
+  .top{gap:.5rem}
+  .top .sun{gap:.4rem;font-size:.7rem}
+  .top .sun input{width:62px}
+  .top .sun output .lbl{display:none}
+  .top .brand{display:none}
+}
+
+/* centred wordmark in the header */
+.top{position:sticky}
+.wordmark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:'Cormorant Garamond',serif;font-weight:500;
+  font-size:1.65rem;letter-spacing:.12em;line-height:1;color:var(--ink);text-decoration:none;padding-inline-start:.12em}
+.wordmark:hover{opacity:.75}
+@media(max-width:600px){.wordmark{font-size:1.35rem;letter-spacing:.08em}}
+@media(max-width:600px){.top .sun input{width:46px}.top .sun{gap:.3rem}.wordmark{font-size:1.2rem;letter-spacing:.06em}}

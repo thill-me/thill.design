@@ -33,7 +33,8 @@
     if (slider && document.activeElement !== slider) slider.value = m;
     if (out) {
       var h = Math.floor(m / 60), mi = m % 60;
-      out.textContent = digits((h < 10 ? '0' : '') + h + ':' + (mi < 10 ? '0' : '') + mi) + ' · ' + (T[l.ph] || l.ph);
+      var hm = digits((h < 10 ? '0' : '') + h + ':' + (mi < 10 ? '0' : '') + mi);
+      if (override == null) out.innerHTML = '<span class="lbl">' + (T.local || '') + ' </span>' + hm; else out.textContent = hm;   // live: the visitor's own clock
     }
     if (nowBtn) nowBtn.hidden = override == null;
   }
