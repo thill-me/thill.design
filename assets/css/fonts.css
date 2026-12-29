@@ -70,3 +70,5 @@ h1,h2,h3,.statement p,.counter b,.price,.pcard h3,.prod h3,.card h3,.p-txt h1,.h
 .wordmark:hover{opacity:.75}
 @media(max-width:600px){.wordmark{font-size:1.35rem;letter-spacing:.08em}}
 @media(max-width:600px){.top .sun input{width:46px}.top .sun{gap:.3rem}.wordmark{font-size:1.2rem;letter-spacing:.06em}}
+.wordmark.wm-ar{font-family:'Amiri',serif;font-weight:400;font-size:1.9rem;letter-spacing:0;padding:0 0 .15em}
+@media(max-width:600px){.wordmark.wm-ar{font-size:1.55rem}}
