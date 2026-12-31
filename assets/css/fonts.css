@@ -73,3 +73,24 @@ h1,h2,h3,.statement p,.counter b,.price,.pcard h3,.prod h3,.card h3,.p-txt h1,.h
 .wordmark.wm-ar{font-family:'Amiri',serif;font-weight:400;font-size:1.9rem;letter-spacing:0;padding:0 0 .15em}
 @media(max-width:600px){.wordmark.wm-ar{font-size:1.55rem}}
 .nav a[aria-current=page]{color:var(--ink)}
+.nav a[aria-current=page]{color:var(--ink)}
+@media(max-width:600px){.nav{gap:.6rem;font-size:.8rem}}
+/* phones: keep Home / Products / About visible as a slim second row */
+@media(max-width:720px){
+  .top{flex-wrap:wrap;row-gap:.35rem;padding-bottom:.45rem}
+  .top .nav{display:contents}
+  .top .nav a:not(.langsw){display:inline-block;order:3;font-size:.8rem;padding:.15rem .5rem}
+  .top .nav a[href$="#products"]{order:4}.top .nav a[href$="about/"]{order:5}
+  .top .nav a:not(.langsw):first-child{margin-inline-start:auto}
+  .top .nav a[href$="about/"]{margin-inline-end:auto}
+  .top .langsw{order:2}
+  .top-start{order:1}
+}
+@media(max-width:720px){
+  .top::after{content:'';order:3;flex-basis:100%;height:0}
+  .top .nav a:not(.langsw){order:4}.top .nav a[href$="#products"]{order:5}.top .nav a[href$="about/"]{order:6}
+  .top .langsw{margin-inline-start:auto}
+  .wordmark{top:1.75rem}
+}
+@media(max-width:720px){.top .nav a.langsw.langsw{margin-inline-start:auto!important;order:2}}
+@media(max-width:720px){[dir=rtl] .top .nav a.langsw.langsw{margin-left:0!important;margin-right:auto!important}}
